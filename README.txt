@@ -1,3 +1,5 @@
+A web application that scans a project’s dependency file to identify known security vulnerabilities, outdated packages, and basic maintenance information.
+
 #Steps to run the tool:
 1.	Extract the folder.
 2.	Open the folder in VScode.
