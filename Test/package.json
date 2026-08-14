@@ -1,0 +1,18 @@
+{
+  "name": "test-npm-project",
+  "version": "1.0.0",
+  "description": "Test project for Dependency Security Checker",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "4.18.2",
+    "lodash": "4.17.15",
+    "debug": "2.6.8",
+    "left-pad": "1.3.0"
+  },
+  "devDependencies": {
+    "mocha": "10.2.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "dependency-security-checker",
+  "version": "1.0.0",
+  "description": "A web application that checks dependencies for vulnerabilities and maintenance status. The application scans package.json (for npm),requirements.txt (for Python) and conanfile.txt, vcpkg.json, CMakeLists.txt and Makefile (for C/C++)files to identify potential security vulnerabilities, outdated packages, and unmaintained dependencies.",
+  "main": "index.js", 
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "concurrently \"npm --prefix backend start\" \"npm --prefix frontend start\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

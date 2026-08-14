@@ -1,0 +1,33 @@
+[requires]
+# -- Secure / Up-to-date Packages --
+# Recent, stable versions of popular libraries
+openssl/3.2.0
+zlib/1.3.1
+spdlog/1.13.0
+fmt/10.2.1
+catch2/3.6.0
+cli11/2.4.2
+nlohmann_json/3.11.3
+eigen/3.4.0
+doctest/2.4.11
+
+# -- Outdated Packages --
+# Older versions with newer, stable releases available
+boost/1.65.1
+libcurl/7.29.0
+libpng/1.6.20
+gtest/1.10.0
+yaml-cpp/0.6.3
+poco/1.9.4
+tbb/2020.3
+
+# -- Vulnerable Packages --
+# Versions with known security vulnerabilities (CVEs)
+libxml2/2.9.1
+expat/2.2.0
+libtiff/4.0.9
+
+# -- Unmaintained Packages --
+# Packages that are no longer actively developed or have been superseded
+cpp-jwt/1.0
+gsl-lite/0.37.0
